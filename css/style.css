@@ -118,3 +118,5 @@ details summary{cursor:pointer;font-weight:700;font-size:.9rem;color:var(--pink)
 
 /* lightbox */
 .lightbox{position:fixed;inset:0;z-index:100;background:#000d;display:grid;place-items:center;padding:20px;cursor:zoom-out}.lightbox[hidden]{display:none}.lightbox img{max-height:92vh;max-width:96vw;border-radius:12px;box-shadow:0 30px 90px #000}.lightbox button{position:absolute;top:14px;right:22px;background:none;border:0;color:#fff;font-size:2.4rem;cursor:pointer}
+
+.wiiu{display:grid;grid-template-columns:1.8fr 1fr;gap:1rem;margin-top:1.4rem;align-items:center}@media(max-width:700px){.wiiu{grid-template-columns:1fr}}
