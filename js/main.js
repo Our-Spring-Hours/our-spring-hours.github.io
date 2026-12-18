@@ -5,20 +5,22 @@
 
   /* ---------- cast ---------- */
   var CAST = [
-    { id: "cody", name: "Cody", ab: "Rally", d: "Instantly merges the best matching pair in the jar.", u: "Unlocked from the start", from: "The one who brings everyone together" },
-    { id: "uraraka", name: "Uraraka", ab: "Zero Gravity", d: "Everything floats for a few seconds, drifting together to merge.", u: "Unlocked from the start", from: "Gravity is a suggestion" },
-    { id: "joseph", name: "Joseph", ab: "Shake It Up", d: "Jostles every orb to repack the jar and free stuck pairs.", u: "Unlocked from the start", from: "If it jams, give it a shake" },
-    { id: "falcon", name: "Falcon", ab: "Falcon Punch", d: "A flaming fist smashes down, shattering small orbs (up to Tomato).", u: "Finish Part I and score 2,500", from: "Subtlety is overrated" },
-    { id: "cementoss", name: "Cementoss", ab: "Stone Shelf", d: "Raises a stone shelf across the jar for a few seconds to catch the pile.", u: "Finish Part I and grow a Tomato", from: "Steady. Solid. Reliable." },
-    { id: "maki", name: "Maki", ab: "Cleansing Fire", d: "Burns away every orb of the smallest tier in the jar.", u: "Finish Part II and score 6,000", from: "Burn away what's in the way" },
+    { id: "cody", name: "Cody", ab: "Rally", d: "Instantly merges the two best matching pairs in the jar.", u: "Unlocked from the start", from: "The one who brings everyone together" },
+    { id: "uraraka", name: "Uraraka", ab: "Zero Gravity", d: "Everything floats for about 4.5 seconds, drifting together to merge.", u: "Unlocked from the start", from: "Gravity is a suggestion" },
+    { id: "joseph", name: "Joseph", ab: "Shake It Up", d: "Jostles every orb to repack the jar and free stuck pairs. Refunds a quarter of the meter.", u: "Unlocked from the start", from: "If it jams, give it a shake" },
+    { id: "falcon", name: "Falcon", ab: "Falcon Punch", d: "A flaming fist smashes down, shattering orbs up to Lantern.", u: "Finish Part I and score 2,500", from: "Subtlety is overrated" },
+    { id: "cementoss", name: "Cementoss", ab: "Stone Shelf", d: "Raises a stone shelf across the jar for 10 seconds to catch the pile.", u: "Finish Part I and grow a Tomato", from: "Steady. Solid. Reliable." },
+    { id: "maki", name: "Maki", ab: "Cleansing Fire", d: "Burns away every orb of the smallest tier, and every stone, in the jar.", u: "Finish Part II and score 6,000", from: "Burn away what's in the way" },
     { id: "light", name: "Light", ab: "Decree", d: "Choose your next piece. Passive: you can see the next four.", u: "Finish Part III and grow a Moon", from: "Everything according to plan" },
     { id: "shigaraki", name: "Shigaraki", ab: "Decay", d: "Tap an orb to crumble it; its neighbors shrink one tier.", u: "Spare Shigaraki in Part II and land a 4-chain", from: "Break it. Then break the pieces" },
-    { id: "allforone", name: "All For One", ab: "Absorb", d: "A vortex drags every orb to the middle of the jar.", u: "Finish the first bonus story and grow a Cherry Tree", from: "Everything is mine to take" },
+    { id: "allforone", name: "All For One", ab: "Absorb", d: "A longer vortex drags every orb to the middle of the jar.", u: "Finish the first bonus story and grow a Cherry Tree", from: "Everything is mine to take" },
     { id: "bigbird", name: "Big Bird", ab: "Count to Five", d: "Your next five drops are all the same tier as the piece in your hand.", u: "Finish Bonus II and score 4,000", from: "Can you count to five with me?" },
     { id: "nagant", name: "Lady Nagant", ab: "Sniper Shot", d: "Tap any orb to take it out cleanly for bonus points. Neighbors stay untouched.", u: "Finish Bonus II and grow a Lantern", from: "One shot. No wasted motion." },
     { id: "mrtim", name: "Mr Tim", ab: "Hostile Takeover", d: "Buys out your smallest orb. Your biggest orb below Cherry Tree grows one tier.", u: "Finish Bonus II and score 8,000", from: "Everything is for sale" },
-    { id: "minion", name: "The Hollow", ab: "Echo", d: "Your next drop leaves an echo: a second orb of the same tier lands beside it.", u: "Get the Friendly Takeover ending and grow a Moon", from: "Quiet. Patient. Not quite gone." },
-    { id: "aiboss", name: "CORTEX-9", ab: "Optimal Solution", d: "Solves the jar: every matching pair merges at once, chaining until no pairs are left. The cost: a pile of long-lasting stones drops in. Passive: sees the next four pieces and charges 60% faster.", u: "Hard to unlock: a very late reward", from: "Every outcome, pre-calculated" }
+    { id: "minion", name: "The Hollow", ab: "Echo", d: "Your next two drops each leave an echo: a second orb of the same tier lands beside them.", u: "Get the Friendly Takeover ending and grow a Moon", from: "Quiet. Patient. Not quite gone." },
+    { id: "aiboss", name: "CORTEX-9", ab: "Optimal Solution", d: "Solves the jar: every matching pair merges at once, chaining until no pairs are left. The cost: a pile of long-lasting stones drops in. Passive: sees the next four pieces and charges 60% faster.", u: "Hard to unlock: a very late reward", from: "Every outcome, pre-calculated" },
+    { id: "una", name: "Una", ab: "Stylus Link", d: "Tap any orb: it flies to its nearest twin and the two merge. Passive: charges 20% faster.", u: "Wii U exclusive - only playable in the Wii U version (everyone can face her online)", from: "Two screens. One big idea." },
+    { id: "aqua", name: "Aqua", ab: "Depth Orb", d: "Your next drop is a wildcard 3D orb: it merges with the first orb it touches, whatever the tier. Passive: sees the next two pieces.", u: "3DS exclusive - only playable in the 3DS version (everyone can face her online)", from: "Depth is all in how you look at it" }
   ];
   var grid = $("#castGrid");
   if (grid) {
